@@ -22,10 +22,6 @@ Fornecer menu no console com as ações:
     Scanner scanner = new Scanner(System.in);
     Stack<String> pilhaLivros = new Stack<String>();
 
-    public Scanner getScanner() {
-        return scanner;
-    }
-
     public void menuPrincipal(){
         int opcao;
         System.out.print("1. Colocar livro\n2. Retirar livro\n3. Ver título do livro do topo da fila\n" +
